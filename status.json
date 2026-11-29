@@ -1,16 +1,16 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-11-29T19:26:58Z",
+ "checked_at": "2026-11-29T23:22:15Z",
  "status": "FAIL",
- "fail_count": 7,
+ "fail_count": 6,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46300940386",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46322923088",
  "results": [
   {
    "check": "tls",
    "status": "PASS",
-   "detail": "valid, expires 2027-01-19 (51 days)"
+   "detail": "valid, expires 2027-01-19 (50 days)"
   },
   {
    "check": "http->https",
@@ -31,11 +31,6 @@
    "check": "sitemap",
    "status": "PASS",
    "detail": "87 pages listed"
-  },
-  {
-   "check": "page /blog/credit-report-errors/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['consumer.ftc.gov']"
   },
   {
    "check": "page /rates/",
@@ -75,7 +70,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "94 pages checked: 88 clean, 6 with problems"
+   "detail": "94 pages checked: 89 clean, 5 with problems"
   },
   {
    "check": "safe browsing (API)",
