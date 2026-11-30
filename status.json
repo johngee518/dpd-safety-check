@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "full",
- "checked_at": "2026-11-30T20:34:00Z",
- "status": "FAIL",
- "fail_count": 7,
- "warn_count": 18,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46507281344",
+ "checked_at": "2026-11-30T20:40:01Z",
+ "status": "WARN",
+ "fail_count": 0,
+ "warn_count": 21,
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46507323210",
  "results": [
   {
    "check": "tls",
@@ -33,36 +33,6 @@
    "detail": "88 pages listed"
   },
   {
-   "check": "page /blog/homebuyer-education-counseling/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['myhome.freddiemac.com', 'www.fanniemae.com']"
-  },
-  {
-   "check": "page /rates/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['www.bls.gov']"
-  },
-  {
-   "check": "page /recap/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['gold-api.com', 'www.alphavantage.co', 'www.bls.gov', 'www.coingecko.com', 'www.worldbank.org']"
-  },
-  {
-   "check": "page /recap/2026-09/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['gold-api.com', 'www.alphavantage.co', 'www.bls.gov', 'www.coingecko.com', 'www.worldbank.org']"
-  },
-  {
-   "check": "page /recap/2026-10/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['gold-api.com', 'www.alphavantage.co', 'www.bls.gov', 'www.coingecko.com', 'www.worldbank.org']"
-  },
-  {
-   "check": "page /recap/2026-11/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['gold-api.com', 'www.alphavantage.co', 'www.bls.gov', 'www.coingecko.com', 'www.worldbank.org']"
-  },
-  {
    "check": "headers /rates/",
    "status": "PASS",
    "detail": "CSP, HSTS, frame protection, nosniff, Referrer-Policy, Permissions-Policy present"
@@ -74,8 +44,8 @@
   },
   {
    "check": "pages",
-   "status": "FAIL",
-   "detail": "95 pages checked: 89 clean, 6 with problems"
+   "status": "PASS",
+   "detail": "95 pages checked: 95 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -155,7 +125,22 @@
   {
    "check": "link",
    "status": "WARN",
+   "detail": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.19 sent this runner to a bot challenge (unblock.federalregister.gov); bot-block, not a hijack"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.2 sent this runner to a bot challenge (unblock.federalregister.gov); bot-block, not a hijack"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
    "detail": "https://www.natronacounty-wy.gov/FAQ.aspx?QID=181 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.ncua.gov/consumers/share-insurance-coverage unreachable (URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>)"
   },
   {
    "check": "link",
@@ -175,7 +160,7 @@
   {
    "check": "outbound links",
    "status": "PASS",
-   "detail": "144 unique: 128 ok, 16 warn, 0 fail"
+   "detail": "144 unique: 125 ok, 19 warn, 0 fail"
   }
  ],
  "sitemap_paths": [
