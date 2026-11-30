@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "full",
- "checked_at": "2026-11-30T20:40:01Z",
+ "checked_at": "2026-11-30T20:45:42Z",
  "status": "WARN",
  "fail_count": 0,
- "warn_count": 21,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46507323210",
+ "warn_count": 19,
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46509237273",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 36715 bytes"
+   "detail": "HTTP 200, 36707 bytes"
   },
   {
    "check": "headers /",
@@ -125,16 +125,6 @@
   {
    "check": "link",
    "status": "WARN",
-   "detail": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.19 sent this runner to a bot challenge (unblock.federalregister.gov); bot-block, not a hijack"
-  },
-  {
-   "check": "link",
-   "status": "WARN",
-   "detail": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.2 sent this runner to a bot challenge (unblock.federalregister.gov); bot-block, not a hijack"
-  },
-  {
-   "check": "link",
-   "status": "WARN",
    "detail": "https://www.natronacounty-wy.gov/FAQ.aspx?QID=181 HTTP 403 (bot-block or server error)"
   },
   {
@@ -160,7 +150,7 @@
   {
    "check": "outbound links",
    "status": "PASS",
-   "detail": "144 unique: 125 ok, 19 warn, 0 fail"
+   "detail": "144 unique: 127 ok, 17 warn, 0 fail"
   }
  ],
  "sitemap_paths": [
