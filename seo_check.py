@@ -550,7 +550,7 @@ def aeo(host, rep, a, out, urls):
         if not arts: rep.fail(path, "no Article JSON-LD"); continue
         o = arts[0]; miss = [k for k in ("headline", "datePublished", "dateModified", "author") if not o.get(k)]
         if miss: rep.fail(path, f"Article JSON-LD missing {miss}")
-        elif (o["author"] or {}).get("name") != "DownPayment Desk": rep.fail(path, f"Article author is {o['author']!r}, expected 'DownPayment Desk'")
+        elif (o["author"] or {}).get("name") not in ("DownPaymentDesk", "DownPayment Desk"): rep.fail(path, f"Article author is {o['author']!r}, expected 'DownPaymentDesk' (owner-name ban: no personal names)")
         elif o["dateModified"] < o["datePublished"]: rep.fail(path, "Article dateModified is before datePublished")
         else: rep.ok(path, f"Article JSON-LD ok (published {o['datePublished']}, modified {o['dateModified']})")
     out["aeo"] = res
