@@ -1,16 +1,16 @@
 {
  "site": "https://downpaymentdesk.com",
- "mode": "quick",
- "checked_at": "2026-12-01T12:13:08Z",
- "status": "WARN",
- "fail_count": 0,
- "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46643913116",
+ "mode": "full",
+ "checked_at": "2026-12-01T21:40:24Z",
+ "status": "FAIL",
+ "fail_count": 80,
+ "warn_count": 24,
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/46751268678",
  "results": [
   {
    "check": "tls",
    "status": "PASS",
-   "detail": "valid, expires 2027-01-19 (49 days)"
+   "detail": "valid, expires 2027-01-19 (48 days)"
   },
   {
    "check": "http->https",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 36711 bytes"
+   "detail": "HTTP 200, 34976 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,402 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "89 pages listed"
+   "detail": "169 pages listed"
+  },
+  {
+   "check": "page /first-time-buyer-programs/",
+   "status": "FAIL",
+   "detail": "inline scripts 1->2"
+  },
+  {
+   "check": "page /first-time-buyer-programs/alabama/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ahfa.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/alaska/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ahfc.us']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/arizona/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['housing.az.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/arkansas/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['adfa.arkansas.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/california/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.calhfa.ca.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/colorado/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.chfainfo.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/connecticut/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.chfa.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/delaware/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.destatehousing.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/district-of-columbia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dchfa.org', 'www.dchfa.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/florida/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.floridahousing.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/hawaii/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dbedt.hawaii.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/idaho/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.idahohousing.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/illinois/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ihda.org', 'www.ihdamortgage.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/indiana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.in.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/iowa/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['opportunityiowa.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/kansas/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['kshousingcorp.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/kentucky/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.kyhousing.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/maine/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.mainehousing.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/maryland/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dhcd.maryland.gov', 'mmp.maryland.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/massachusetts/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.masshousing.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/michigan/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.michigan.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/minnesota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['mnhousing.gov', 'www.mnhousing.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/missouri/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['mhdc.com', 'www.mhdc.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/montana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['commerce.mt.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/nebraska/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.nifa.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/new-jersey/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.nj.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/new-mexico/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['housingnm.org', 'www.housingnm.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/north-carolina/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.nchfa.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/north-dakota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ndhousing.nd.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/ohio/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['myohiohome.org', 'www.ohiohome.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/oklahoma/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ohfa.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/oregon/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.oregon.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/rhode-island/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.rihousing.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/south-carolina/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['schousing.sc.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/south-dakota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.sdhousing.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/tennessee/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['thda.org', 'www.thda.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/washington/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['heretohome.org', 'www.wshfc.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/west-virginia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.wvhdf.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/wyoming/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.wyomingcda.com']"
+  },
+  {
+   "check": "page /states/alabama/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ahfa.com', 'www.revenue.alabama.gov']"
+  },
+  {
+   "check": "page /states/alaska/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ahfc.us']"
+  },
+  {
+   "check": "page /states/arizona/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['housing.az.gov']"
+  },
+  {
+   "check": "page /states/arkansas/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['adfa.arkansas.gov', 'www.dfa.arkansas.gov']"
+  },
+  {
+   "check": "page /states/california/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['leginfo.legislature.ca.gov', 'www.calhfa.ca.gov', 'www.lavote.gov']"
+  },
+  {
+   "check": "page /states/colorado/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.chfainfo.com', 'www.summitcountyco.gov']"
+  },
+  {
+   "check": "page /states/connecticut/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['portal.ct.gov', 'www.chfa.org']"
+  },
+  {
+   "check": "page /states/delaware/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['revenue.delaware.gov', 'www.delcode.delaware.gov', 'www.destatehousing.com']"
+  },
+  {
+   "check": "page /states/district-of-columbia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['code.dccouncil.gov', 'dchfa.org', 'otr.cfo.dc.gov', 'www.dchfa.org']"
+  },
+  {
+   "check": "page /states/florida/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['floridarevenue.com', 'www.floridahousing.org']"
+  },
+  {
+   "check": "page /states/hawaii/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dbedt.hawaii.gov', 'dlnr.hawaii.gov']"
+  },
+  {
+   "check": "page /states/idaho/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.idahohousing.com']"
+  },
+  {
+   "check": "page /states/illinois/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['tax.illinois.gov', 'www.ihda.org', 'www.ihdamortgage.org']"
+  },
+  {
+   "check": "page /states/indiana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.in.gov']"
+  },
+  {
+   "check": "page /states/iowa/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['opportunityiowa.gov', 'www.legis.iowa.gov']"
+  },
+  {
+   "check": "page /states/kansas/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['kshousingcorp.org']"
+  },
+  {
+   "check": "page /states/kentucky/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['revenue.ky.gov', 'www.kyhousing.org']"
+  },
+  {
+   "check": "page /states/maine/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.maine.gov', 'www.mainehousing.org']"
+  },
+  {
+   "check": "page /states/maryland/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dat.maryland.gov', 'dhcd.maryland.gov', 'mmp.maryland.gov']"
+  },
+  {
+   "check": "page /states/massachusetts/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.mass.gov', 'www.masshousing.com']"
+  },
+  {
+   "check": "page /states/michigan/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.michigan.gov']"
+  },
+  {
+   "check": "page /states/minnesota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['mnhousing.gov', 'www.mnhousing.gov', 'www.revenue.state.mn.us']"
+  },
+  {
+   "check": "page /states/missouri/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['mhdc.com', 'www.mhdc.com']"
+  },
+  {
+   "check": "page /states/montana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['commerce.mt.gov']"
+  },
+  {
+   "check": "page /states/nebraska/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['revenue.nebraska.gov', 'www.nifa.org']"
+  },
+  {
+   "check": "page /states/new-jersey/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.nj.gov']"
+  },
+  {
+   "check": "page /states/new-mexico/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['housingnm.org', 'www.housingnm.org']"
+  },
+  {
+   "check": "page /states/north-carolina/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ncdor.gov', 'www.nchfa.com']"
+  },
+  {
+   "check": "page /states/north-dakota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ndhousing.nd.gov']"
+  },
+  {
+   "check": "page /states/ohio/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['codes.ohio.gov', 'myohiohome.org', 'www.ohiohome.org']"
+  },
+  {
+   "check": "page /states/oklahoma/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.ohfa.org', 'www.oscn.net']"
+  },
+  {
+   "check": "page /states/oregon/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.oregon.gov', 'www.oregonlegislature.gov']"
+  },
+  {
+   "check": "page /states/rhode-island/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['tax.ri.gov', 'www.rihousing.com']"
+  },
+  {
+   "check": "page /states/south-carolina/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dor.sc.gov', 'schousing.sc.gov']"
+  },
+  {
+   "check": "page /states/south-dakota/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['sdlegislature.gov', 'www.sdhousing.org']"
+  },
+  {
+   "check": "page /states/tennessee/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['thda.org', 'www.thda.org', 'www.tn.gov']"
+  },
+  {
+   "check": "page /states/washington/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dor.wa.gov', 'heretohome.org', 'www.wshfc.org']"
+  },
+  {
+   "check": "page /states/west-virginia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['code.wvlegislature.gov', 'www.wvhdf.com']"
+  },
+  {
+   "check": "page /states/wyoming/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.wyomingcda.com']"
   },
   {
    "check": "headers /rates/",
@@ -44,8 +439,8 @@
   },
   {
    "check": "pages",
-   "status": "PASS",
-   "detail": "96 pages checked: 96 clean, 0 with problems"
+   "status": "FAIL",
+   "detail": "176 pages checked: 97 clean, 79 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -56,6 +451,131 @@
    "check": "safe browsing (transparency report)",
    "status": "PASS",
    "detail": "no unsafe content found"
+  },
+  {
+   "check": "outbound links (affiliate skipped)",
+   "status": "PASS",
+   "detail": "skipped 42 Amazon/CJ affiliate URL(s); never fetched"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://data.census.gov/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/CPIAUCSL unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/DGS10 unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/FEDFUNDS unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MORTGAGE15US unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MORTGAGE30US unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MSPUS unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/UNRATE unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://housing.az.gov/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://housing.az.gov/general-public/home-plus HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://law.justia.com/codes/new-mexico/chapter-14/article-8/section-14-8-15/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.aboutads.info/choices HTTP 429 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.bls.gov/cpi/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.bls.gov/cps/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.chfainfo.com HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.kslegislature.gov/b2023_24/laws/028_000_0000_chapter/028_001_0000_article/028_001_0015_section/028_001_0015_k/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.mass.gov/info-details/massachusetts-tax-rates HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.natronacounty-wy.gov/FAQ.aspx?QID=181 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.rd.usda.gov/sites/default/files/Guarantee_SFH_Flyer.pdf HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.tn.gov/revenue/taxes/local-taxes/recordation-taxes/due-date-tax-rate.html HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.zillow.com/research/data/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "outbound links",
+   "status": "PASS",
+   "detail": "281 unique: 258 ok, 23 warn, 0 fail"
   }
  ],
  "sitemap_paths": [
@@ -113,6 +633,7 @@
   "/blog/student-loans-and-buying/",
   "/blog/t-bills/",
   "/blog/tax-refund-bonus-windfalls/",
+  "/blog/title-insurance/",
   "/blog/va-usda-loans/",
   "/blog/where/",
   "/calculators/",
@@ -125,11 +646,51 @@
   "/fha-mip-calculator/",
   "/first-time-buyer-checklist/",
   "/first-time-buyer-programs/",
+  "/first-time-buyer-programs/alabama/",
+  "/first-time-buyer-programs/alaska/",
+  "/first-time-buyer-programs/arizona/",
+  "/first-time-buyer-programs/arkansas/",
+  "/first-time-buyer-programs/california/",
+  "/first-time-buyer-programs/colorado/",
+  "/first-time-buyer-programs/connecticut/",
+  "/first-time-buyer-programs/delaware/",
+  "/first-time-buyer-programs/district-of-columbia/",
+  "/first-time-buyer-programs/florida/",
+  "/first-time-buyer-programs/hawaii/",
+  "/first-time-buyer-programs/idaho/",
+  "/first-time-buyer-programs/illinois/",
+  "/first-time-buyer-programs/indiana/",
+  "/first-time-buyer-programs/iowa/",
+  "/first-time-buyer-programs/kansas/",
+  "/first-time-buyer-programs/kentucky/",
+  "/first-time-buyer-programs/maine/",
+  "/first-time-buyer-programs/maryland/",
+  "/first-time-buyer-programs/massachusetts/",
+  "/first-time-buyer-programs/michigan/",
+  "/first-time-buyer-programs/minnesota/",
+  "/first-time-buyer-programs/missouri/",
+  "/first-time-buyer-programs/montana/",
+  "/first-time-buyer-programs/nebraska/",
+  "/first-time-buyer-programs/new-jersey/",
+  "/first-time-buyer-programs/new-mexico/",
+  "/first-time-buyer-programs/north-carolina/",
+  "/first-time-buyer-programs/north-dakota/",
+  "/first-time-buyer-programs/ohio/",
+  "/first-time-buyer-programs/oklahoma/",
+  "/first-time-buyer-programs/oregon/",
+  "/first-time-buyer-programs/rhode-island/",
+  "/first-time-buyer-programs/south-carolina/",
+  "/first-time-buyer-programs/south-dakota/",
+  "/first-time-buyer-programs/tennessee/",
+  "/first-time-buyer-programs/washington/",
+  "/first-time-buyer-programs/west-virginia/",
+  "/first-time-buyer-programs/wyoming/",
   "/glossary/",
   "/home-buying-timeline/",
   "/home-values-by-state/",
   "/homes/",
   "/how-long-to-save/",
+  "/loan-estimate-explained/",
   "/loan-types/",
   "/markets/",
   "/mortgage-rates-today/",
@@ -145,6 +706,45 @@
   "/recap/2026-12/",
   "/states-with-no-transfer-tax/",
   "/states/",
+  "/states/alabama/",
+  "/states/alaska/",
+  "/states/arizona/",
+  "/states/arkansas/",
+  "/states/california/",
+  "/states/colorado/",
+  "/states/connecticut/",
+  "/states/delaware/",
+  "/states/district-of-columbia/",
+  "/states/florida/",
+  "/states/hawaii/",
+  "/states/idaho/",
+  "/states/illinois/",
+  "/states/indiana/",
+  "/states/iowa/",
+  "/states/kansas/",
+  "/states/kentucky/",
+  "/states/maine/",
+  "/states/maryland/",
+  "/states/massachusetts/",
+  "/states/michigan/",
+  "/states/minnesota/",
+  "/states/missouri/",
+  "/states/montana/",
+  "/states/nebraska/",
+  "/states/new-jersey/",
+  "/states/new-mexico/",
+  "/states/north-carolina/",
+  "/states/north-dakota/",
+  "/states/ohio/",
+  "/states/oklahoma/",
+  "/states/oregon/",
+  "/states/rhode-island/",
+  "/states/south-carolina/",
+  "/states/south-dakota/",
+  "/states/tennessee/",
+  "/states/washington/",
+  "/states/west-virginia/",
+  "/states/wyoming/",
   "/terms/",
   "/tracker/",
   "/zip-home-values/"
