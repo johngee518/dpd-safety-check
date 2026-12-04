@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-04T16:54:28Z",
+ "checked_at": "2026-12-04T19:18:28Z",
  "status": "FAIL",
- "fail_count": 84,
+ "fail_count": 99,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47381118605",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47406860885",
  "results": [
   {
    "check": "tls",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "172 pages listed"
+   "detail": "188 pages listed"
   },
   {
    "check": "page /blog/compare-mortgage-rates/",
@@ -51,6 +51,11 @@
    "check": "page /blog/flood-insurance/",
    "status": "FAIL",
    "detail": "unknown external domains ['msc.fema.gov']"
+  },
+  {
+   "check": "page /fha-loan-limits/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['apps.hud.gov']"
   },
   {
    "check": "page /first-time-buyer-programs/",
@@ -108,6 +113,11 @@
    "detail": "unknown external domains ['www.floridahousing.org']"
   },
   {
+   "check": "page /first-time-buyer-programs/georgia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dca.georgia.gov']"
+  },
+  {
    "check": "page /first-time-buyer-programs/hawaii/",
    "status": "FAIL",
    "detail": "unknown external domains ['dbedt.hawaii.gov']"
@@ -141,6 +151,11 @@
    "check": "page /first-time-buyer-programs/kentucky/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.kyhousing.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/louisiana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.lhc.la.gov']"
   },
   {
    "check": "page /first-time-buyer-programs/maine/",
@@ -183,6 +198,11 @@
    "detail": "unknown external domains ['www.nifa.org']"
   },
   {
+   "check": "page /first-time-buyer-programs/new-hampshire/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.nhhousing.org']"
+  },
+  {
    "check": "page /first-time-buyer-programs/new-jersey/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.nj.gov']"
@@ -218,6 +238,11 @@
    "detail": "unknown external domains ['www.oregon.gov']"
   },
   {
+   "check": "page /first-time-buyer-programs/pennsylvania/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.phfa.org']"
+  },
+  {
    "check": "page /first-time-buyer-programs/rhode-island/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.rihousing.com']"
@@ -238,6 +263,16 @@
    "detail": "unknown external domains ['thda.org', 'www.thda.org']"
   },
   {
+   "check": "page /first-time-buyer-programs/utah/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['utahhousingcorp.org', 'www.utahhousingcorp.org']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/vermont/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['vhfa.org', 'www.vhfa.org']"
+  },
+  {
    "check": "page /first-time-buyer-programs/washington/",
    "status": "FAIL",
    "detail": "unknown external domains ['heretohome.org', 'www.wshfc.org']"
@@ -246,6 +281,11 @@
    "check": "page /first-time-buyer-programs/west-virginia/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.wvhdf.com']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/wisconsin/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.wheda.com']"
   },
   {
    "check": "page /first-time-buyer-programs/wyoming/",
@@ -303,6 +343,11 @@
    "detail": "unknown external domains ['floridarevenue.com', 'www.floridahousing.org']"
   },
   {
+   "check": "page /states/georgia/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['dca.georgia.gov', 'dor.georgia.gov']"
+  },
+  {
    "check": "page /states/hawaii/",
    "status": "FAIL",
    "detail": "unknown external domains ['dbedt.hawaii.gov', 'dlnr.hawaii.gov']"
@@ -336,6 +381,11 @@
    "check": "page /states/kentucky/",
    "status": "FAIL",
    "detail": "unknown external domains ['revenue.ky.gov', 'www.kyhousing.org']"
+  },
+  {
+   "check": "page /states/louisiana/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.lhc.la.gov']"
   },
   {
    "check": "page /states/maine/",
@@ -378,6 +428,11 @@
    "detail": "unknown external domains ['revenue.nebraska.gov', 'www.nifa.org']"
   },
   {
+   "check": "page /states/new-hampshire/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['gc.nh.gov', 'www.nhhousing.org', 'www.revenue.nh.gov']"
+  },
+  {
    "check": "page /states/new-jersey/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.nj.gov']"
@@ -413,6 +468,11 @@
    "detail": "unknown external domains ['www.oregon.gov', 'www.oregonlegislature.gov']"
   },
   {
+   "check": "page /states/pennsylvania/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.pa.gov', 'www.phfa.org']"
+  },
+  {
    "check": "page /states/rhode-island/",
    "status": "FAIL",
    "detail": "unknown external domains ['tax.ri.gov', 'www.rihousing.com']"
@@ -433,6 +493,16 @@
    "detail": "unknown external domains ['thda.org', 'www.thda.org', 'www.tn.gov']"
   },
   {
+   "check": "page /states/utah/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['utahhousingcorp.org', 'www.utahhousingcorp.org']"
+  },
+  {
+   "check": "page /states/vermont/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['tax.vermont.gov', 'vhfa.org', 'www.vhfa.org']"
+  },
+  {
    "check": "page /states/washington/",
    "status": "FAIL",
    "detail": "unknown external domains ['dor.wa.gov', 'heretohome.org', 'www.wshfc.org']"
@@ -441,6 +511,11 @@
    "check": "page /states/west-virginia/",
    "status": "FAIL",
    "detail": "unknown external domains ['code.wvlegislature.gov', 'www.wvhdf.com']"
+  },
+  {
+   "check": "page /states/wisconsin/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.revenue.wi.gov', 'www.wheda.com']"
   },
   {
    "check": "page /states/wyoming/",
@@ -460,7 +535,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "179 pages checked: 96 clean, 83 with problems"
+   "detail": "195 pages checked: 97 clean, 98 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -541,6 +616,7 @@
   "/down-payment-calculator/",
   "/dti-calculator/",
   "/electricity-rates/",
+  "/fha-loan-limits/",
   "/fha-mip-calculator/",
   "/first-time-buyer-checklist/",
   "/first-time-buyer-programs/",
@@ -554,6 +630,7 @@
   "/first-time-buyer-programs/delaware/",
   "/first-time-buyer-programs/district-of-columbia/",
   "/first-time-buyer-programs/florida/",
+  "/first-time-buyer-programs/georgia/",
   "/first-time-buyer-programs/hawaii/",
   "/first-time-buyer-programs/idaho/",
   "/first-time-buyer-programs/illinois/",
@@ -561,6 +638,7 @@
   "/first-time-buyer-programs/iowa/",
   "/first-time-buyer-programs/kansas/",
   "/first-time-buyer-programs/kentucky/",
+  "/first-time-buyer-programs/louisiana/",
   "/first-time-buyer-programs/maine/",
   "/first-time-buyer-programs/maryland/",
   "/first-time-buyer-programs/massachusetts/",
@@ -569,6 +647,7 @@
   "/first-time-buyer-programs/missouri/",
   "/first-time-buyer-programs/montana/",
   "/first-time-buyer-programs/nebraska/",
+  "/first-time-buyer-programs/new-hampshire/",
   "/first-time-buyer-programs/new-jersey/",
   "/first-time-buyer-programs/new-mexico/",
   "/first-time-buyer-programs/north-carolina/",
@@ -576,12 +655,16 @@
   "/first-time-buyer-programs/ohio/",
   "/first-time-buyer-programs/oklahoma/",
   "/first-time-buyer-programs/oregon/",
+  "/first-time-buyer-programs/pennsylvania/",
   "/first-time-buyer-programs/rhode-island/",
   "/first-time-buyer-programs/south-carolina/",
   "/first-time-buyer-programs/south-dakota/",
   "/first-time-buyer-programs/tennessee/",
+  "/first-time-buyer-programs/utah/",
+  "/first-time-buyer-programs/vermont/",
   "/first-time-buyer-programs/washington/",
   "/first-time-buyer-programs/west-virginia/",
+  "/first-time-buyer-programs/wisconsin/",
   "/first-time-buyer-programs/wyoming/",
   "/glossary/",
   "/home-buying-timeline/",
@@ -602,6 +685,7 @@
   "/recap/2026-10/",
   "/recap/2026-11/",
   "/recap/2026-12/",
+  "/refinance-calculator/",
   "/states-with-no-transfer-tax/",
   "/states/",
   "/states/alabama/",
@@ -614,6 +698,7 @@
   "/states/delaware/",
   "/states/district-of-columbia/",
   "/states/florida/",
+  "/states/georgia/",
   "/states/hawaii/",
   "/states/idaho/",
   "/states/illinois/",
@@ -621,6 +706,7 @@
   "/states/iowa/",
   "/states/kansas/",
   "/states/kentucky/",
+  "/states/louisiana/",
   "/states/maine/",
   "/states/maryland/",
   "/states/massachusetts/",
@@ -629,6 +715,7 @@
   "/states/missouri/",
   "/states/montana/",
   "/states/nebraska/",
+  "/states/new-hampshire/",
   "/states/new-jersey/",
   "/states/new-mexico/",
   "/states/north-carolina/",
@@ -636,12 +723,16 @@
   "/states/ohio/",
   "/states/oklahoma/",
   "/states/oregon/",
+  "/states/pennsylvania/",
   "/states/rhode-island/",
   "/states/south-carolina/",
   "/states/south-dakota/",
   "/states/tennessee/",
+  "/states/utah/",
+  "/states/vermont/",
   "/states/washington/",
   "/states/west-virginia/",
+  "/states/wisconsin/",
   "/states/wyoming/",
   "/terms/",
   "/tracker/",
