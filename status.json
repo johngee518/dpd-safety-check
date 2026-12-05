@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-05T20:57:14Z",
+ "checked_at": "2026-12-05T23:06:53Z",
  "status": "FAIL",
  "fail_count": 100,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47568354795",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47580612023",
  "results": [
   {
    "check": "tls",
