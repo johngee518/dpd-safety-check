@@ -1,16 +1,16 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-05T19:25:33Z",
+ "checked_at": "2026-12-05T20:57:14Z",
  "status": "FAIL",
  "fail_count": 100,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47559506928",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47568354795",
  "results": [
   {
    "check": "tls",
    "status": "PASS",
-   "detail": "valid, expires 2027-01-19 (45 days)"
+   "detail": "valid, expires 2027-01-19 (44 days)"
   },
   {
    "check": "http->https",
