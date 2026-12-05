@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-05T08:24:16Z",
+ "checked_at": "2026-12-05T10:57:00Z",
  "status": "FAIL",
- "fail_count": 99,
+ "fail_count": 100,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47498889139",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47511929653",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34994 bytes"
+   "detail": "HTTP 200, 34984 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,12 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "188 pages listed"
+   "detail": "189 pages listed"
+  },
+  {
+   "check": "page /blog/2027-loan-limits/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['apps.hud.gov']"
   },
   {
    "check": "page /blog/compare-mortgage-rates/",
@@ -535,7 +540,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "195 pages checked: 97 clean, 98 with problems"
+   "detail": "196 pages checked: 97 clean, 99 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -553,6 +558,7 @@
   "/about/",
   "/blog/",
   "/blog/15-vs-30/",
+  "/blog/2027-loan-limits/",
   "/blog/adjustable-rate-mortgages/",
   "/blog/assistance-types/",
   "/blog/cd-ladder/",
