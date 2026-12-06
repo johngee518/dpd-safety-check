@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-06T08:59:59Z",
+ "checked_at": "2026-12-06T10:58:26Z",
  "status": "FAIL",
  "fail_count": 100,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47630729366",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47641254176",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34984 bytes"
+   "detail": "HTTP 200, 34995 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "189 pages listed"
+   "detail": "190 pages listed"
   },
   {
    "check": "page /blog/2027-loan-limits/",
@@ -540,7 +540,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "196 pages checked: 97 clean, 99 with problems"
+   "detail": "197 pages checked: 98 clean, 99 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -594,6 +594,7 @@
   "/blog/large-deposits-bank-statements/",
   "/blog/loan-estimate-closing-disclosure/",
   "/blog/low-appraisal/",
+  "/blog/ml-2026-14-child-support/",
   "/blog/money-market-funds/",
   "/blog/mortgage-credit-certificate/",
   "/blog/mortgage-interest-tax/",
