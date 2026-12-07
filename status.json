@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-07T03:20:21Z",
+ "checked_at": "2026-12-07T10:00:17Z",
  "status": "FAIL",
  "fail_count": 100,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47741662325",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47795635502",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34995 bytes"
+   "detail": "HTTP 200, 34983 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "190 pages listed"
+   "detail": "191 pages listed"
   },
   {
    "check": "page /blog/2027-loan-limits/",
@@ -540,7 +540,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "197 pages checked: 98 clean, 99 with problems"
+   "detail": "198 pages checked: 99 clean, 99 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -601,6 +601,7 @@
   "/blog/mortgage-underwriting/",
   "/blog/pmi/",
   "/blog/points/",
+  "/blog/practice-mortgage-payment/",
   "/blog/preapproval/",
   "/blog/property-taxes/",
   "/blog/rate-lock/",
