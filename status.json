@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-08T05:24:40Z",
+ "checked_at": "2026-12-08T11:03:37Z",
  "status": "FAIL",
- "fail_count": 100,
+ "fail_count": 101,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/47994020143",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/48045913471",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34714 bytes"
+   "detail": "HTTP 200, 34680 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "191 pages listed"
+   "detail": "192 pages listed"
   },
   {
    "check": "page /blog/2027-loan-limits/",
@@ -56,6 +56,11 @@
    "check": "page /blog/flood-insurance/",
    "status": "FAIL",
    "detail": "unknown external domains ['msc.fema.gov']"
+  },
+  {
+   "check": "page /blog/is-your-down-payment-insured/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.sipc.org']"
   },
   {
    "check": "page /fha-loan-limits/",
@@ -540,7 +545,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "198 pages checked: 99 clean, 99 with problems"
+   "detail": "199 pages checked: 99 clean, 100 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -591,6 +596,7 @@
   "/blog/i-bonds/",
   "/blog/index-funds-basics/",
   "/blog/ira-first-home/",
+  "/blog/is-your-down-payment-insured/",
   "/blog/large-deposits-bank-statements/",
   "/blog/loan-estimate-closing-disclosure/",
   "/blog/low-appraisal/",
