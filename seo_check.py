@@ -453,8 +453,8 @@ def run(a, rep, out):
 # ---------- answer-engine (AEO) checks: FAQ schema = visible text, Article schema, llms.txt, AI bots, freshness, citations ----------
 AI_BOTS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "CCBot")
 AEO_PAGES = {  # path -> max age in days of the visible 'Updated' date (None = page has no data date)
-    "/calculators/": 10, "/tracker/": None, "/rates/": 10, "/mortgage-rates-today/": 10, "/home-values-by-state/": 3,
-    "/homes/": 3, "/states/texas/": 3, "/first-time-buyer-programs/texas/": 3,
+    "/calculators/": 10, "/tracker/": None, "/rates/": 10, "/mortgage-rates-today/": 10, "/home-values-by-state/": 80,  # monthly Zillow ZHVI: month-end as-of date (same window as ZHVI_MAX_DAYS)
+    "/homes/": 3, "/states/texas/": 35, "/first-time-buyer-programs/texas/": 35,  # Texas Checked lines: monthly re-check of annual ACS/state rules
     "/states-with-no-transfer-tax/": 3, "/property-tax-by-state/": 3}
 AEO_LANG_PAGES = ["/states/texas/", "/rates/", "/calculators/", "/tracker/", "/property-tax-by-state/"]
 ZHVI_MAX_DAYS = 80  # Zillow publishes a month's ZHVI mid-way through the next month
