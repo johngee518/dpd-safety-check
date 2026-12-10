@@ -520,7 +520,9 @@ def aeo(host, rep, a, out, urls):
             diff = next(((v, l) for v, l in zip(vis + [None] * len(ld), ld + [None] * len(vis)) if v != l), None)
             rep.fail(path, f"FAQPage JSON-LD does not match visible FAQ text (visible {len(vis)}, schema {len(ld)}; first difference {diff})")
         if 'class="aeo-who"' not in b: rep.warn(path, "no 'who this is for' line")
-        m = re.search(r'<p class="aeo-upd">(.*?)</p>', b, re.S)
+        # Dec 1 site change (deef4be): the aeo-upd "Updated" line became a class="fresh" "As of"/"Checked" line.
+        ms = list(re.finditer(r'<p class="(?:aeo-upd|fresh)">(.*?)</p>', b, re.S))
+        m = next((x for x in ms if '<time datetime=' in x.group(1)), ms[0] if ms else None)
         if mx is not None:
             if not m: rep.fail(path, "no visible 'Updated' date line"); continue
             d = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', m.group(1))
