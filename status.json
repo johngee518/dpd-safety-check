@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
- "mode": "quick",
- "checked_at": "2026-12-11T07:42:12Z",
+ "mode": "full",
+ "checked_at": "2026-12-11T14:55:06Z",
  "status": "FAIL",
- "fail_count": 11,
- "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/48738464863",
+ "fail_count": 14,
+ "warn_count": 33,
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/48807334914",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34646 bytes"
+   "detail": "HTTP 200, 34641 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,17 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "202 pages listed"
+   "detail": "205 pages listed"
+  },
+  {
+   "check": "page /blog/moving-costs-budget/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.fmcsa.dot.gov']"
+  },
+  {
+   "check": "page /first-time-buyer-programs/mississippi/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.mshomecorp.com']"
   },
   {
    "check": "page /first-time-buyer-programs/nevada/",
@@ -61,6 +71,11 @@
    "check": "page /states-with-no-transfer-tax/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.oktibbeha.ms.gov']"
+  },
+  {
+   "check": "page /states/mississippi/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['www.mshomecorp.com', 'www.oktibbeha.ms.gov', 'www2.census.gov']"
   },
   {
    "check": "page /states/nevada/",
@@ -95,7 +110,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "208 pages checked: 198 clean, 10 with problems"
+   "detail": "211 pages checked: 198 clean, 13 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -106,6 +121,176 @@
    "check": "safe browsing (transparency report)",
    "status": "PASS",
    "detail": "no unsafe content found"
+  },
+  {
+   "check": "outbound links (affiliate skipped)",
+   "status": "PASS",
+   "detail": "skipped 51 Amazon/CJ affiliate URL(s); never fetched"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://data.census.gov/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/CPIAUCSL unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/DGS10 unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/FEDFUNDS unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MORTGAGE15US unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MORTGAGE30US unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/MSPUS unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://fred.stlouisfed.org/series/UNRATE unreachable (TimeoutError: The read operation timed out)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://hcr.ny.gov HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://hcr.ny.gov/achieving-dream-program-1 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://hcr.ny.gov/down-payment-assistance-loan-dpal HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://hcr.ny.gov/low-interest-rate-program-1 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://hcr.ny.gov/sonyma HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://housing.az.gov/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://housing.az.gov/general-public/home-plus HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://law.justia.com/codes/new-mexico/chapter-14/article-8/section-14-8-15/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=11911 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.aboutads.info/choices HTTP 429 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.bls.gov/cpi/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.bls.gov/cps/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.chfainfo.com HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.fdic.gov/national-rates-and-rate-caps HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.fdic.gov/resources/deposit-insurance HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.fmcsa.dot.gov/protect-your-move HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.mass.gov/info-details/massachusetts-tax-rates HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.natronacounty-wy.gov/FAQ.aspx?QID=181 HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loan-program HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.rd.usda.gov/sites/default/files/Guarantee_SFH_Flyer.pdf HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.revenue.nh.gov/taxes-glance/real-estate-transfer-tax HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.tn.gov/revenue/taxes/local-taxes/recordation-taxes/due-date-tax-rate.html HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "link",
+   "status": "WARN",
+   "detail": "https://www.zillow.com/research/data/ HTTP 403 (bot-block or server error)"
+  },
+  {
+   "check": "outbound links",
+   "status": "PASS",
+   "detail": "359 unique: 327 ok, 32 warn, 0 fail"
   }
  ],
  "sitemap_paths": [
@@ -156,6 +341,7 @@
   "/blog/mortgage-credit-certificate/",
   "/blog/mortgage-interest-tax/",
   "/blog/mortgage-underwriting/",
+  "/blog/moving-costs-budget/",
   "/blog/pmi/",
   "/blog/points/",
   "/blog/practice-mortgage-payment/",
@@ -210,6 +396,7 @@
   "/first-time-buyer-programs/massachusetts/",
   "/first-time-buyer-programs/michigan/",
   "/first-time-buyer-programs/minnesota/",
+  "/first-time-buyer-programs/mississippi/",
   "/first-time-buyer-programs/missouri/",
   "/first-time-buyer-programs/montana/",
   "/first-time-buyer-programs/nebraska/",
@@ -282,6 +469,7 @@
   "/states/massachusetts/",
   "/states/michigan/",
   "/states/minnesota/",
+  "/states/mississippi/",
   "/states/missouri/",
   "/states/montana/",
   "/states/nebraska/",
