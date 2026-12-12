@@ -33,12 +33,14 @@ jobs:
     steps:
       - name: Gate (skip if a check ran in the last 40 min; pick quick or full)
         id: gate
+        env:
+          IN_MODE: ${{ inputs.mode }}
         run: |
           get() { gh api "repos/$R/contents/$1?ref=status" --jq .content 2>/dev/null | base64 -d 2>/dev/null; }
           NOW=$(date -u +%s)
           LAST=$(get status.json | python3 -c "import sys,json,datetime as d;print(int(d.datetime.fromisoformat(json.load(sys.stdin)['checked_at'].replace('Z','+00:00')).timestamp()))" 2>/dev/null || echo 0)
           LFULL=$(get last_full.txt | tr -dc 0-9); LFULL=${LFULL:-0}
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=1" >> $GITHUB_OUTPUT; echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=1" >> $GITHUB_OUTPUT; echo "mode=$IN_MODE" >> $GITHUB_OUTPUT; exit 0; fi
           if [ $((NOW-LAST)) -lt 2400 ]; then echo "Skip: last check $(( (NOW-LAST)/60 )) min ago"; exit 0; fi
           MODE=quick; H=$(date -u +%H); TODAY14=$(date -u -d "$(date -u +%F) 14:00" +%s)
           if { [ "$H" -ge 14 ] && [ "$LFULL" -lt "$TODAY14" ]; } || [ $((NOW-LFULL)) -gt 93600 ]; then MODE=full; fi
