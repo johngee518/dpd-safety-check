@@ -1,0 +1,18 @@
+# Light live-site accuracy check for downpaymentdesk.com (stdlib only, read-only, no secrets).
+# Moved here from the private site repo on 2026-12-12 (John approved) so it runs on free public-repo minutes.
+name: Light accuracy check
+on:
+  schedule:
+    - cron: "7 10 * * *"   # daily 4:07 AM CT
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: light-accuracy, cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: python3 light_accuracy.py
