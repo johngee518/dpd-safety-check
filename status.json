@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-13T06:57:14Z",
- "status": "FAIL",
- "fail_count": 2,
+ "checked_at": "2026-12-13T13:12:29Z",
+ "status": "WARN",
+ "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/49079244685",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/49113846260",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34665 bytes"
+   "detail": "HTTP 200, 34676 bytes"
   },
   {
    "check": "headers /",
@@ -30,12 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "206 pages listed"
-  },
-  {
-   "check": "page /privacy/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['youradchoices.com']"
+   "detail": "207 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -49,8 +44,8 @@
   },
   {
    "check": "pages",
-   "status": "FAIL",
-   "detail": "212 pages checked: 211 clean, 1 with problems"
+   "status": "PASS",
+   "detail": "213 pages checked: 213 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -97,6 +92,7 @@
   "/blog/hidden-costs-of-homeownership/",
   "/blog/home-inspection/",
   "/blog/homebuyer-education-counseling/",
+  "/blog/homestead-exemption/",
   "/blog/how-much-down-payment/",
   "/blog/hysa/",
   "/blog/i-bonds/",
