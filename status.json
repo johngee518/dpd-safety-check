@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-16T07:59:23Z",
+ "checked_at": "2026-12-16T12:55:16Z",
  "status": "FAIL",
  "fail_count": 2,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/49748762590",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/49801443734",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34693 bytes"
+   "detail": "HTTP 200, 34678 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "209 pages listed"
+   "detail": "210 pages listed"
   },
   {
    "check": "page /blog/assumable-mortgages/",
@@ -50,7 +50,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "215 pages checked: 214 clean, 1 with problems"
+   "detail": "216 pages checked: 215 clean, 1 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -89,6 +89,7 @@
   "/blog/escrow-homeowners-insurance/",
   "/blog/extra-payments/",
   "/blog/fed-and-mortgage-rates/",
+  "/blog/fha-203k-renovation-loans/",
   "/blog/fha-vs-conventional/",
   "/blog/final-walkthrough/",
   "/blog/first-home-checklist/",
