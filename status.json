@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-17T15:23:00Z",
+ "checked_at": "2026-12-17T16:07:12Z",
  "status": "FAIL",
- "fail_count": 4,
+ "fail_count": 3,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50087121176",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50096387996",
  "results": [
   {
    "check": "tls",
@@ -43,11 +43,6 @@
    "detail": "unknown external domains ['archives.hud.gov']"
   },
   {
-   "check": "page /first-time-buyer-programs/connecticut/",
-   "status": "FAIL",
-   "detail": "HTTP RemoteDisconnected: Remote end closed connection without response"
-  },
-  {
    "check": "headers /rates/",
    "status": "PASS",
    "detail": "CSP, HSTS, frame protection, nosniff, Referrer-Policy, Permissions-Policy present"
@@ -60,7 +55,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "217 pages checked: 214 clean, 3 with problems"
+   "detail": "217 pages checked: 215 clean, 2 with problems"
   },
   {
    "check": "safe browsing (API)",
