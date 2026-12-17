@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-17T08:56:48Z",
+ "checked_at": "2026-12-17T10:13:14Z",
  "status": "FAIL",
- "fail_count": 2,
+ "fail_count": 3,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50015156088",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50028898574",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34678 bytes"
+   "detail": "HTTP 200, 34672 bytes"
   },
   {
    "check": "headers /",
@@ -30,12 +30,17 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "210 pages listed"
+   "detail": "211 pages listed"
   },
   {
    "check": "page /blog/assumable-mortgages/",
    "status": "FAIL",
    "detail": "unknown external domains ['www.benefits.va.gov']"
+  },
+  {
+   "check": "page /blog/manufactured-home-loans/",
+   "status": "FAIL",
+   "detail": "unknown external domains ['archives.hud.gov']"
   },
   {
    "check": "headers /rates/",
@@ -50,7 +55,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "216 pages checked: 215 clean, 1 with problems"
+   "detail": "217 pages checked: 215 clean, 2 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -109,6 +114,7 @@
   "/blog/large-deposits-bank-statements/",
   "/blog/loan-estimate-closing-disclosure/",
   "/blog/low-appraisal/",
+  "/blog/manufactured-home-loans/",
   "/blog/ml-2026-14-child-support/",
   "/blog/money-market-funds/",
   "/blog/mortgage-credit-certificate/",
