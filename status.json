@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-18T06:50:32Z",
- "status": "FAIL",
- "fail_count": 3,
+ "checked_at": "2026-12-18T10:10:11Z",
+ "status": "WARN",
+ "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50243193867",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50273215763",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34672 bytes"
+   "detail": "HTTP 200, 34652 bytes"
   },
   {
    "check": "headers /",
@@ -30,17 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "211 pages listed"
-  },
-  {
-   "check": "page /blog/assumable-mortgages/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['www.benefits.va.gov']"
-  },
-  {
-   "check": "page /blog/manufactured-home-loans/",
-   "status": "FAIL",
-   "detail": "unknown external domains ['archives.hud.gov']"
+   "detail": "212 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -54,8 +44,8 @@
   },
   {
    "check": "pages",
-   "status": "FAIL",
-   "detail": "217 pages checked: 215 clean, 2 with problems"
+   "status": "PASS",
+   "detail": "218 pages checked: 218 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -127,6 +117,7 @@
   "/blog/points/",
   "/blog/practice-mortgage-payment/",
   "/blog/preapproval/",
+  "/blog/property-tax-appeal/",
   "/blog/property-taxes/",
   "/blog/rate-lock/",
   "/blog/rent-vs-buy/",
