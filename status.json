@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-18T16:44:45Z",
+ "checked_at": "2026-12-18T18:22:13Z",
  "status": "WARN",
  "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50341381822",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50359581071",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34652 bytes"
+   "detail": "HTTP 200, 31098 bytes"
   },
   {
    "check": "headers /",
