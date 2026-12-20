@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-20T06:42:25Z",
+ "checked_at": "2026-12-20T10:43:53Z",
  "status": "WARN",
  "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50592483687",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/50614892494",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34198 bytes"
+   "detail": "HTTP 200, 34173 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "213 pages listed"
+   "detail": "214 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -45,7 +45,7 @@
   {
    "check": "pages",
    "status": "PASS",
-   "detail": "219 pages checked: 219 clean, 0 with problems"
+   "detail": "220 pages checked: 220 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -91,6 +91,7 @@
   "/blog/first-time-buyer-programs/",
   "/blog/flood-insurance/",
   "/blog/habits/",
+  "/blog/heloc-basics/",
   "/blog/hidden-costs-of-homeownership/",
   "/blog/home-inspection/",
   "/blog/home-warranty-vs-homeowners-insurance/",
