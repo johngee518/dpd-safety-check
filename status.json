@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-23T06:30:11Z",
+ "checked_at": "2026-12-23T10:33:00Z",
  "status": "WARN",
  "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/51266349966",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/51310388191",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34194 bytes"
+   "detail": "HTTP 200, 34183 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "216 pages listed"
+   "detail": "217 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -45,7 +45,7 @@
   {
    "check": "pages",
    "status": "PASS",
-   "detail": "222 pages checked: 222 clean, 0 with problems"
+   "detail": "223 pages checked: 223 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -66,6 +66,7 @@
   "/blog/2027-loan-limits/",
   "/blog/401k-loan-down-payment/",
   "/blog/adjustable-rate-mortgages/",
+  "/blog/appraisal-gap-clause/",
   "/blog/assistance-types/",
   "/blog/assumable-mortgages/",
   "/blog/cd-ladder/",
