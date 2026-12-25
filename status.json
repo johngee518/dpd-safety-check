@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-25T09:28:33Z",
+ "checked_at": "2026-12-25T10:16:16Z",
  "status": "WARN",
  "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/51763031914",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/51768999936",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34209 bytes"
+   "detail": "HTTP 200, 34210 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "218 pages listed"
+   "detail": "219 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -45,7 +45,7 @@
   {
    "check": "pages",
    "status": "PASS",
-   "detail": "224 pages checked: 224 clean, 0 with problems"
+   "detail": "225 pages checked: 225 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -136,6 +136,7 @@
   "/blog/student-loans-and-buying/",
   "/blog/t-bills/",
   "/blog/tax-refund-bonus-windfalls/",
+  "/blog/temporary-rate-buydowns/",
   "/blog/title-insurance/",
   "/blog/va-usda-loans/",
   "/blog/where/",
