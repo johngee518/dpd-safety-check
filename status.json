@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-30T09:38:06Z",
+ "checked_at": "2026-12-30T11:45:40Z",
  "status": "WARN",
  "fail_count": 0,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/52722832046",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/52743188476",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 34436 bytes"
+   "detail": "HTTP 200, 34456 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "223 pages listed"
+   "detail": "224 pages listed"
   },
   {
    "check": "headers /rates/",
@@ -45,7 +45,7 @@
   {
    "check": "pages",
    "status": "PASS",
-   "detail": "229 pages checked: 229 clean, 0 with problems"
+   "detail": "230 pages checked: 230 clean, 0 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -69,6 +69,7 @@
   "/blog/appraisal-gap-clause/",
   "/blog/assistance-types/",
   "/blog/assumable-mortgages/",
+  "/blog/buying-a-car-while-saving-for-a-house/",
   "/blog/buying-a-home-with-unmarried-partner/",
   "/blog/cd-ladder/",
   "/blog/changing-jobs-while-buying/",
