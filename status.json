@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2026-12-31T07:53:21Z",
+ "checked_at": "2026-12-31T09:53:59Z",
  "status": "FAIL",
  "fail_count": 6,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/52926790641",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/52943245004",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 35675 bytes"
+   "detail": "HTTP 200, 35702 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "224 pages listed"
+   "detail": "225 pages listed"
   },
   {
    "check": "page /",
@@ -70,7 +70,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "230 pages checked: 225 clean, 5 with problems"
+   "detail": "231 pages checked: 226 clean, 5 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -103,6 +103,7 @@
   "/blog/co-borrower-cosigner/",
   "/blog/compare-mortgage-rates/",
   "/blog/condo-hoa-buying/",
+  "/blog/contract-to-closing-timeline-week-by-week/",
   "/blog/credit-cards-while-house-hunting/",
   "/blog/credit-report-errors/",
   "/blog/credit-score-mortgage/",
