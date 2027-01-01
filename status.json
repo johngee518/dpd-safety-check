@@ -1,11 +1,11 @@
 {
  "site": "https://downpaymentdesk.com",
  "mode": "quick",
- "checked_at": "2027-01-01T03:44:04Z",
+ "checked_at": "2027-01-01T11:31:02Z",
  "status": "FAIL",
  "fail_count": 6,
  "warn_count": 1,
- "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/53083910598",
+ "run_url": "https://github.com/johngee518/dpd-safety-check/actions/runs/53132295783",
  "results": [
   {
    "check": "tls",
@@ -20,7 +20,7 @@
   {
    "check": "site up",
    "status": "PASS",
-   "detail": "HTTP 200, 35702 bytes"
+   "detail": "HTTP 200, 35680 bytes"
   },
   {
    "check": "headers /",
@@ -30,7 +30,7 @@
   {
    "check": "sitemap",
    "status": "PASS",
-   "detail": "225 pages listed"
+   "detail": "227 pages listed"
   },
   {
    "check": "page /",
@@ -70,7 +70,7 @@
   {
    "check": "pages",
    "status": "FAIL",
-   "detail": "231 pages checked: 226 clean, 5 with problems"
+   "detail": "233 pages checked: 228 clean, 5 with problems"
   },
   {
    "check": "safe browsing (API)",
@@ -136,6 +136,7 @@
   "/blog/index-funds-basics/",
   "/blog/ira-first-home/",
   "/blog/is-your-down-payment-insured/",
+  "/blog/jumbo-loans-basics/",
   "/blog/large-deposits-bank-statements/",
   "/blog/loan-estimate-closing-disclosure/",
   "/blog/low-appraisal/",
@@ -252,6 +253,7 @@
   "/recap/2026-10/",
   "/recap/2026-11/",
   "/recap/2026-12/",
+  "/recap/2027-01/",
   "/refinance-calculator/",
   "/states-with-no-transfer-tax/",
   "/states/",
